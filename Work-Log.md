@@ -10,4 +10,14 @@
 - Started writing the problem statement and the setup of the independent project by creating a GitHub repository and project in IntelliJ. (4 hours)
 
 2020-01-27
-Setup the settings.xml with the properties for the dependencies in the POM file.
+- Setup the settings.xml with the properties for the dependencies in the POM file for the individual project.
+
+2020-01-28
+- Added information about my Professional Development Presentation to the student repository.
+- Working on Exercise 2 and need to calculate age. (2.5 Hours)
+
+2020-02-01
+- Create a user search method to search the sample database for users by first and last name. Added a doPost method to handle the post request. Still need to format the JSP. (5 Hours)
+- Formatted the JSP layout (1 Hour)
+- Improved the SQL select statement so 1 search term can be matched in 2 columns. Just need to Java Doc yet. (1 Hour)
+- Refactored the UserData and SearchUser classes to reduce the amount of code, and finished Java Doc. (1.5 Hours)
