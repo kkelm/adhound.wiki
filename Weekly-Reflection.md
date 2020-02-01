@@ -1,0 +1,29 @@
+# Weekly Reflection
+
+A week in the life of Enterprise Java. and provide a general overview of how things went: achievements and struggles. 
+
+
+### Week 1 - 5 hours
+
+Tasks Completed:
+ * Finished Week 1 Activities and Exercise
+ * Started on Week 2 Activities
+ * Came up with an individual project called *AdHound*
+ * Created a repository for the individual project 
+ * Wrote the problem statement for the individual project
+ * Found a topic for the Professional Development Presentation
+
+For Professional Development Presentation topic I chose AWS CodePipelines, because I feel having an in-depth knowledge of deploying applications will help me in the future.
+
+The struggles I faced was just re-familiarizing myself with the Java language, since I haven't touched it in about 6 months.
+ 
+### Week 2 - 11 hours
+
+Tasks Completed:
+ * Finished Week 2 Activities and Exercise
+ * Java Doc'd the code for Exercise 2
+ * Presented a brief overview of my individual project to the class
+ 
+Need to work on Project Technologies/Techniques, Design, and Project Plan for the individual project.
+ 
+ This week's struggle was with Exercise 2. Finding a good way to calculate the age of a user took some time, and reviewing Project 4 from the Advanced Java class so I could apply some of the code to this exercise was time consuming.
