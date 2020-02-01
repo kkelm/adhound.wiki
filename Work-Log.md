@@ -10,7 +10,7 @@
 - Started writing the problem statement and the setup of the independent project by creating a GitHub repository and project in IntelliJ. (4 hours)
 
 2020-01-27
-- Setup the settings.xml with the properties for the dependencies in the POM file for the individual project.
+- Setup the settings.xml with the properties for the dependencies in the POM file for the individual project. (1 Hour)
 
 2020-01-28
 - Added information about my Professional Development Presentation to the student repository.
