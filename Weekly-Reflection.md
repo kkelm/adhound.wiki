@@ -3,7 +3,7 @@
 A week in the life of Enterprise Java. and provide a general overview of how things went: achievements and struggles. 
 
 
-### Week 1 - 5 hours
+### Week 1 - 7 hours
 
 Tasks Completed:
  * Finished Week 1 Activities and Exercise
