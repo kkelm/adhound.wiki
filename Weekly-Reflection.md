@@ -17,7 +17,7 @@ For Professional Development Presentation topic I chose AWS CodePipelines, becau
 
 The struggles I faced was just re-familiarizing myself with the Java language, since I haven't touched it in about 6 months.
  
-### Week 2 - 11 hours
+### Week 2 - 16 hours
 
 Tasks Completed:
  * Finished Week 2 Activities and Exercise
