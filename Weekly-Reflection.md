@@ -26,4 +26,9 @@ Tasks Completed:
  
 Need to work on Project Technologies/Techniques, Design, and Project Plan for the individual project.
  
- This week's struggle was with Exercise 2. Finding a good way to calculate the age of a user took some time, and reviewing Project 4 from the Advanced Java class so I could apply some of the code to this exercise was time consuming.
+This week's struggle was with Exercise 2. Finding a good way to calculate the age of a user took some time, and reviewing Project 4 from the Advanced Java class so I could apply some of the code to this exercise was time consuming.
+
+### Week 3
+* Finished Week 3 Activities
+
+The JUnit activity was held up because of properties in the settings.xml in IntellJ were conflicting with the properties in the POM file. The lesson learned was when you're dealing with multiple projects and using the settings.xml, don't keep keep a settings.xml file in the default location. Place it in the individual project directory.
