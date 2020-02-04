@@ -21,3 +21,13 @@
 - Formatted the JSP layout (1 Hour)
 - Improved the SQL select statement so 1 search term can be matched in 2 columns. Just need to Java Doc yet. (1 Hour)
 - Refactored the UserData and SearchUser classes to reduce the amount of code, and finished Java Doc. (1.5 Hours)
+
+## Week 3
+2020-02-02
+- Created a Database class, created an AdHound database, and worked on a method to run a SQL file that creates the tables for the database. (2 Hours)
+
+2020-02-03
+- Finished Week 3 Activites for Log4J and Activity 1, and watch the first 3 videos for Week 3. (4 Hours)
+
+2020-02-04
+- Finished Week 3 Activites for JUnit and watch the 4th video for Week 3. (2 Hours)
