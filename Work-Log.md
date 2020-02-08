@@ -31,3 +31,6 @@
 
 2020-02-04
 - Finished Week 3 Activites for JUnit and watch the 4th video for Week 3. (2 Hours)
+
+2020-02-07
+- Worked on entering project information for AdHound into Jira. Created components in Jira which hold tasks that need to be done, along with some time estimates. Still need to enter information for database, web services, and more user account information. (3 Hours)
