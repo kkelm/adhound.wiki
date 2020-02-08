@@ -31,6 +31,11 @@
 
 2020-02-04
 - Finished Week 3 Activites for JUnit and watch the 4th video for Week 3. (2 Hours)
+- Finished the 1st half and started work on the 2nd half of the Week 3 exercise. (3 hours)
+
+2020-02-05
+- Working on Week 3 Captcha exercise, and got the file to read via a BufferedReader and added the values to an ArrayList of integers. (2 Hours)
+- Working on Week 3 Captcha exercise, and added tests for FileNotFound and array values match the same type. (1 Hour)
 
 2020-02-07
 - Worked on entering project information for AdHound into Jira. Created components in Jira which hold tasks that need to be done, along with some time estimates. Still need to enter information for database, web services, and more user account information. (3 Hours)
