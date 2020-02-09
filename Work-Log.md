@@ -43,5 +43,6 @@
 2020-02-08
 - Worked on Week 3's Exercise and got the tests to pass. Just need to refactor if needed, run a couple more tests, and JavaDoc. (4 Hours)
 
+## Week 4
 2020-02-09
 - Finished refactoring Week 3 Exercise due to the additional tests, and added a screenshot of the log and coverage information. (6 Hours)
