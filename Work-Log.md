@@ -39,3 +39,9 @@
 
 2020-02-07
 - Worked on entering project information for AdHound into Jira. Created components in Jira which hold tasks that need to be done, along with some time estimates. Still need to enter information for database, web services, and more user account information. (3 Hours)
+
+2020-02-08
+- Worked on Week 3's Exercise and got the tests to pass. Just need to refactor if needed, run a couple more tests, and JavaDoc. (4 Hours)
+
+2020-02-09
+- Finished refactoring Week 3 Exercise due to the additional tests, and added a screenshot of the log and coverage information. (6 Hours)
