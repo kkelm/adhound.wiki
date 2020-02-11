@@ -52,3 +52,4 @@
 
 2020-02-11
 - Continued work on the project plan and uploaded the mockups and ERG to GitHub. (4 Hours)
+- Put together a quick workflow. (1 Hour)
