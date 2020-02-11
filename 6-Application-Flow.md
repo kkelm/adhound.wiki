@@ -46,12 +46,12 @@ pages.  JDBCRealm used for authentication (users, users_roles, and roles table).
 1. User clicks on the Add Report button in the upper right-hand corner.
 1. User selects the type of report.
 1. User selects the required information into the report form.
-  -1. Location
-  -1. Location Level
-  -1. Location Room
-  -1. Location Wall
-  -1. Panel
-  -1. Ads for the Panel
+    1. Location
+    1. Location Level
+    1. Location Room
+    1. Location Wall
+    1. Panel
+    1. Ads for the Panel
   - Repeat steps 2-6
 1. If authentication fails, show error message/page.
 1. If authentication is successful, then the user is taken to the list of available panels.
