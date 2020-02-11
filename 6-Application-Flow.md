@@ -11,52 +11,56 @@
 1. If user is authenticated, the server will handle allowing access to edit 
 pages.  JDBCRealm used for authentication (users, users_roles, and roles table).
 1. If authentication fails, show error message/page.
+1. If authentication is successful, then the user is taken to the dashboard.
 
 ### Locations
+1. User clicks on the Locations button.
+1. User clicks on the Add Location button in the upper right-hand corner.
+1. User fills in the required information into the location form.
+1. If authentication fails, show error message/page.
+1. If authentication is successful, then the user is taken to the list of available locations.
 
+### Advertisers
+1. User clicks on the Advertisers button.
+1. User clicks on the Add Advertiser button in the upper right-hand corner.
+1. User fills in the required information into the advertiser form.
+1. If authentication fails, show error message/page.
+1. If authentication is successful, then the user is taken to the list of available advertisers.
 
-1. Page sends a request to view trail reports servlet along with criteria 
-(all, region, date, name, etc).
-1. Servlet uses the trailreports dao to select reports according to criteria
-1. Dao performs select and creates report objects from results.
-1. Dao returns list of report matching criteria to servlet.
-1. Servlet sends list back to trail reports jsp.
-1. Trail reports jsp displays the reports.
-1. Consider paging results so page does not get super long and too much data 
-is sent.
+### Advertisements
+1. User clicks on the Ads button.
+1. User clicks on the Add Advertisement button in the upper right-hand corner.
+1. User fills in the required information into the advertisement form.
+1. If authentication fails, show error message/page.
+1. If authentication is successful, then the user is taken to the list of available advertisements.
 
-### View Trail
+### Panels/Boards
+1. User clicks on the Panels button.
+1. User clicks on the Add Panel button in the upper right-hand corner.
+1. User fills in the required information into the panel form.
+1. If authentication fails, show error message/page.
+1. If authentication is successful, then the user is taken to the list of available panels.
 
-1. Page sends a request to view trail servlet along with criteria 
-(all, region, name, etc).
-1. Servlet uses the trail dao to select trails according to criteria
-1. Dao performs select and creates trail objects from results.
-1. Dao returns list of trails matching criteria to servlet.
-1. Servlet sends list back to trail  jsp.
-1. Trail reports jsp displays the trails.
-1. Consider paging results so page does not get super long and too much data 
-is sent.
+### Create Run Report
+1. User clicks on the Reports button.
+1. User clicks on the Add Report button in the upper right-hand corner.
+1. User selects the type of report.
+1. User selects the required information into the report form.
+  1. Location
+  1. Location Level
+  1. Location Room
+  1. Location Wall
+  1. Panel
+  1. Ads for the Panel
+  - Repeat steps 2-6
+1. If authentication fails, show error message/page.
+1. If authentication is successful, then the user is taken to the list of available panels.
 
-### About
-
-1. Static page - html only? 
-1. Consider making contact info configurable.
-
-### Add Trail Report
-1. Option only available to logged in users with proper role
-1. User selects trail to report on
-1. User enters trail report details
-1. Details are sent to Add Trail Report servlet
-1. Servlet creates trail report object
-1. Servlet sends object to dao
-1. Dao adds report to the database
-1. Servlet sends confirmation to report page that report has been added.
-
-### Add Trail 
-1. Option only available to logged in users with proper role
-1. User enters trail  details
-1. Details are sent to Add Trail  servlet
-1. Servlet creates trail  object
-1. Servlet sends object to dao
-1. Dao adds trail to the database
-1. Servlet sends confirmation to trail page that trail has been added.
+### View Run Report
+#### Option 1
+1. User clicks on the Reports button.
+1. User clicks on the run report from the list of reports.
+#### Option 2
+1. User clicks on the Locations button.
+1. User clicks on a location.
+1. User clicks on a report listed below the location information.
