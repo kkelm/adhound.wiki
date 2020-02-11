@@ -8,6 +8,25 @@ A Minimum Viable Product (MVP) will consist of giving a user the ability to regi
 - Panels/Boards
 - Run Report
 
+### Project Technologies/Techniques
+- Security/Authentication
+-- Tomcat's JDBC Realm Authentication
+-- Distributor Administration Role: create/read/update/delete (CRUB) of all data
+-- Distributor Role: create locations, create advertisers, create ads, create panel, edit entered data, and view a run report
+- Database
+-- MySQL
+-- Store users and roles
+-- Store all data for the locations, advertisers, ads, panel and run reports
+- ORM Framework
+-- Hibernate 5
+- Dependency Management
+-- Maven
+- CSS
+-- Bootstrap
+- Data Validation
+-- Bootstrap Validator for front end
+-- Explore Hibernate's validation
+
 ### Project Timeline
 - [x] Create project repository on GitHub
 - [x] Create project structure in intellij and push
