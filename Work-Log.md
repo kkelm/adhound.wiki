@@ -46,3 +46,9 @@
 ## Week 4
 2020-02-09
 - Finished refactoring Week 3 Exercise due to the additional tests, and added a screenshot of the log and coverage information. (6 Hours)
+
+2020-02-10
+- Worked on mockups of the screen designs for AdHound, and started work on the project plan. (4 Hours)
+
+2020-02-11
+- Continued work on the project plan and uploaded the mockups and ERG to GitHub. (4 Hours)
