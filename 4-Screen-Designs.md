@@ -1,5 +1,5 @@
 # Login
-![AdHound Login](https://github.com/kkelm/adhound/blob/dev/images/screen-designs/Login.png){: border="1"}
+![AdHound Login](https://github.com/kkelm/adhound/blob/dev/images/screen-designs/Login.png){ border=1 }
 
 # Dashboard
 ![AdHound Dashboard](https://github.com/kkelm/adhound/blob/dev/images/screen-designs/Dashboard.png)
