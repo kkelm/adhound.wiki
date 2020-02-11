@@ -1,1 +1,1 @@
-(User Stories on Jira)[https://devfecta.atlassian.net/browse/AH]
+[User Stories on Jira](https://devfecta.atlassian.net/browse/AH)
