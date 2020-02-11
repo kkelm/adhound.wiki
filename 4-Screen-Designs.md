@@ -15,3 +15,6 @@
 
 # Panels
 ![AdHound Panels](https://github.com/kkelm/adhound/blob/dev/images/screen-designs/Panels.png)
+
+# Run Report
+![AdHound Run Report](https://github.com/kkelm/adhound/blob/dev/images/screen-designs/Run_Report.png)
