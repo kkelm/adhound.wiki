@@ -1,5 +1,5 @@
 A Minimum Viable Product (MVP) will consist of giving a user the ability to register, login, and view a run report. The project is broken up into the following components which eventually will come together to produce a run report.
-- Database
+- Database [ERG Diagram](https://github.com/kkelm/adhound/wiki/5-Database-Design)
 - Web Services
 - User Account
 - Locations
