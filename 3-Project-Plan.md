@@ -10,9 +10,9 @@ A Minimum Viable Product (MVP) will consist of giving a user the ability to regi
 
 ### Project Technologies/Techniques
 - Security/Authentication
- - Tomcat's JDBC Realm Authentication
- - Distributor Administration Role: create/read/update/delete (CRUB) of all data
- - Distributor Role: create locations, create advertisers, create ads, create panel, edit entered data, and view a run report
+  - Tomcat's JDBC Realm Authentication
+  - Distributor Administration Role: create/read/update/delete (CRUB) of all data
+  - Distributor Role: create locations, create advertisers, create ads, create panel, edit entered data, and view a run report
 - Database
 -- MySQL
 -- Store users and roles
