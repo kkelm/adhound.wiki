@@ -9,7 +9,7 @@ A Minimum Viable Product (MVP) will consist of giving a user the ability to regi
 - Run Report
 
 ### Project Timeline
-- [*] Create project repository on GitHub
+- [x] Create project repository on GitHub
 - [ ] Create project structure in intellij and push
 - [ ] Add link to list of indie projects in student repo.
 - [ ] Complete Problem Statement
