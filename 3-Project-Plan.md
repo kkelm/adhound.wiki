@@ -11,7 +11,7 @@ A Minimum Viable Product (MVP) will consist of giving a user the ability to regi
 ### Project Technologies/Techniques
 * Security/Authentication
   * Tomcat's JDBC Realm Authentication
-  * Distributor Administration Role: create/read/update/delete (CRUB) of all data
+  * Distributor Administration Role: create/read/update/delete (CRUD) of all data
   * Distributor Role: create locations, create advertisers, create ads, create panel, edit entered data, and view a run report
 * Database
   * MySQL
@@ -80,7 +80,7 @@ A Minimum Viable Product (MVP) will consist of giving a user the ability to regi
 - [ ] Add the trail entity (test, dev and prod dbs)
 - [ ] Realize that these daos are repetitive. Refactor into a generic dao!
 - [ ] Add update and delete functionality in jsp for user and role
-- [ ] Build the trail search jsp
+- [ ] Build the location search jsp
 - [ ] Build the trail add/update/delete jsp
 - [ ] Prepare for Checkpoint 2: Database designed and created, at least one DAO implemented with Hibernate, DAO is unit tested, Log4J is implemented (no System.out.printlns), class design and any other diagrams you plan to use have been created. 
 
