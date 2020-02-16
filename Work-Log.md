@@ -53,3 +53,12 @@
 2020-02-11
 - Continued work on the project plan and uploaded the mockups and ERG to GitHub. (4 Hours)
 - Put together a quick workflow. (1 Hour)
+- Added user_roles table to the database, updated the ERG, and updated some screen designs. (3 Hours)
+
+2020-02-13
+- Worked on Week 4 Activity, continuing the activity by applying it to my project, and still laying out the login page. (6 Hours)
+- Fixed the annotation for the user state by changing it to OneToOne. (1 Hour)
+
+2020-02-15
+- Update the user data DAO with a method to search for a user by ID. Ran into some dependency issues when writing the test, and fixed them. (2 Hours)
+- Added the CRUD code to my project for Week 4's Exercise. Found out foreign key constraints can be a pain when you're trying to delete. Especially when you're buidling your own SQL file. (3 Hours)
