@@ -62,3 +62,7 @@
 2020-02-15
 - Update the user data DAO with a method to search for a user by ID. Ran into some dependency issues when writing the test, and fixed them. (2 Hours)
 - Added the CRUD code to my project for Week 4's Exercise. Found out foreign key constraints can be a pain when you're trying to delete. Especially when you're buidling your own SQL file. (3 Hours)
+
+## Week 5
+2020-02-16
+- 
