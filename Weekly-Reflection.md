@@ -2,9 +2,7 @@
 
 A week in the life of Enterprise Java. and provide a general overview of how things went: achievements and struggles. 
 
-
 ### Week 1 - 7 hours
-
 Tasks Completed:
  * Finished Week 1 Activities and Exercise
  * Started on Week 2 Activities
@@ -18,7 +16,6 @@ For Professional Development Presentation topic I chose AWS CodePipelines, becau
 The struggles I faced was just re-familiarizing myself with the Java language, since I haven't touched it in about 6 months.
  
 ### Week 2 - 16 hours
-
 Tasks Completed:
  * Finished Week 2 Activities and Exercise
  * Java Doc'd the code for Exercise 2
@@ -29,7 +26,8 @@ Need to work on Project Technologies/Techniques, Design, and Project Plan for th
 This week's struggle was with Exercise 2. Finding a good way to calculate the age of a user took some time, and reviewing Project 4 from the Advanced Java class so I could apply some of the code to this exercise was time consuming.
 
 ### Week 3 - 21 Hours
-* Finished Week 3 Activities
+Tasks Completed:
+* Finished Week 3 Activities and Exercise
 
 The JUnit activity was held up because of properties in the settings.xml in IntellJ were conflicting with the properties in the POM file. The lesson learned was when you're dealing with multiple projects and using the settings.xml, don't keep keep a settings.xml file in the default location. Place it in the individual project directory.
 
@@ -37,4 +35,14 @@ Not related to class activities, but still related to web development. While wor
 
 The captcha exercise proved to be harder than I thought, but it's done. The hardest part was to calculate the totals based on the specifications.
 
-### Week 4 -  Hours
+### Week 4 - 30 Hours
+Tasks Completed:
+* Finished Week 4 Activities
+* Finished Week 4 Exercise, by adding the DOA and CRUD methods to my independent project. Just need to JavaDoc.
+* Created screen designs for my independent project.
+* Created a quick workflow for my independent project.
+* Modified the AdHound database to have a user_roles table, and updated the ERG diagram.
+
+This week was mostly dealt with working with the AdHound database and gaining some understanding of the OneToOne, OneToMany, and ManyToOne annotations. Also, when modifying the SQL file for the AdHound database I had a rookie moment when changing the user_users table to user_roles. I couldn't get the SQL file to import because I needed to move the user_roles block to the bottom of the file because of the foreign key constraints.
+
+When adding the CRUD methods to the UserData DAO most of them worked right off the bat, except the delete. That was because I forgot to add "ON DELETE CASCADE" to the foreign key constraint of the user_roles table.
