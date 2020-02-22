@@ -65,4 +65,26 @@
 
 ## Week 5
 2020-02-16
-- 
+- Added a screenshot for Week 4 Exercise and JavaDoc'd the UserData DAO and its tests. Also wrote up a Weekly Reflection for Week 4. (1 Hour)
+
+2020-02-17
+-Started watching Week 5 videos and working on logging and tests. (4 Hours)
+
+2020-02-18
+- Fixed the logging for the tests because the log files weren't getting created in the the right directory. The property.filename wasn't getting referenced. (1 Hour)
+- Created a UserRole class and refactored the UserData DAO so when a user is added to the database the user also gets assign a default role of Distributor. Also, JavaDoc'd the State and UserRole classes. (2 Hours)
+- Created a CrudService service to handle the CRUD methods. It's not pretty, will need to refactor to make it more readable, and will have to add the other CRUD methods. (2 Hours)
+
+2020-02-19
+- Worked on the CRUD service to make the CRUD methods more generic, and applied it to the UserData DAO. (2 Hours)
+- Reworked the CrudService so the CRUD methods can be separate from methods more specifc to a class. Also, created a registration form and tied it to the controller. (7 Hours)
+
+2020-02-20
+- Created an entity for locations and tied it to a user using @OneToMany and @manytoone, and created a test for the insert of a location. Need to create tests for the rest of location CRUD. (2 Hours)
+- Created tests for CUD of user locations. The tests are based of a specific user's locations. (2 Hours)
+
+2020-02-21
+- Reworked the User and Location test to compare the whole entity instead of just a property. (3 Hours)
+
+2020-02-22
+- Fixed a Git commit issue that was caused by my adhound.log file being 700Mb. Which was probably from a loop I had in my Location test file. (2 Hours)
