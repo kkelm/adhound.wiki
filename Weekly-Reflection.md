@@ -46,3 +46,14 @@ Tasks Completed:
 This week was mostly dealt with working with the AdHound database and gaining some understanding of the OneToOne, OneToMany, and ManyToOne annotations. Also, when modifying the SQL file for the AdHound database I had a rookie moment when changing the user_users table to user_roles. I couldn't get the SQL file to import because I needed to move the user_roles block to the bottom of the file because of the foreign key constraints.
 
 When adding the CRUD methods to the UserData DAO most of them worked right off the bat, except the delete. That was because I forgot to add "ON DELETE CASCADE" to the foreign key constraint of the user_roles table.
+
+### Week 5 -  Hours
+Tasks Completed:
+* Finished Week 5 Activities and Exercise
+* Created a OneToMany ManyToOne relationship for Hibernate to relate the users table to the locations table.
+* Fixed a logging issue where my log files weren't being put into the projects logs directory.
+* Created a generic CRUD file and cleaned up the code for the DAOs.
+* Created tests for the Location data.
+* Overrode the .equals for the User and Location entities so I can compare their objects.
+
+This week was all about getting familiar with Hibernate and DAOs. Once I got the generic DAO created I learned to appreciate Hibernate a little more. The biggest blocker was understanding how to setup the OneToOne and OneToMany. Also, this week I played around with creating some tests to see if I could test automated results, which might not be the best way to handle some tests.
