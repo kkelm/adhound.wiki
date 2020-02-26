@@ -41,7 +41,7 @@ A Minimum Viable Product (MVP) will consist of giving a user the ability to regi
 - [ ] Create the role dao unit tests
 - [ ] Add a jsp to display user and role
 - [ ] Add jsp to add a user
-
+<!--
 ### Week 6
 - [ ] Create db on AWS
 - [ ] Deploy to AWS for first time
@@ -121,3 +121,4 @@ A Minimum Viable Product (MVP) will consist of giving a user the ability to regi
 ### Week 16
 - [ ] Weekly journal entry
 - [ ] Final touches before code complete
+-->
