@@ -88,3 +88,18 @@
 
 2020-02-22
 - Fixed a Git commit issue that was caused by my adhound.log file being 700Mb. Which was probably from a loop I had in my Location test file. (2 Hours)
+- Finished Week 6 Activities and Exercise, but had issues with changing the root MySQL password on AWS so I had to reintall MySQL on AWS. Got the independent project deployed, but still working on the Maven profiles. Also, I will need to start working on the View side of things this coming week. (7 Hours)
+
+## Week 6
+2020-02-27
+- Worked on the layout for the main template and integrating Bootstrap and FontAwesome. (4 Hours)
+- Touched up the responsiveness of the main template. (1 Hour)
+
+2020-03-01
+- Ran around in circles the past 2 days trying to figure out how to link my CSS, JS, and image file to my JSPs. (8 Hours)
+
+2020-03-02
+- Finish figured out the issue with the JS, CSS, and images not showing up in the JSP. It had to do with the servlet-mapping property in the web.xml. (4 Hours)
+
+2020-03-03
+- Worked on displaying all location for a specific user and formatting of the table for displaying the data. Also, reworked the web.xml so I don't need the servlet-mapping. (3 Hours)
