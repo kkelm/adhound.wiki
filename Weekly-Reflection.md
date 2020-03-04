@@ -47,9 +47,9 @@ This week was mostly dealt with working with the AdHound database and gaining so
 
 When adding the CRUD methods to the UserData DAO most of them worked right off the bat, except the delete. That was because I forgot to add "ON DELETE CASCADE" to the foreign key constraint of the user_roles table.
 
-### Week 5 -  Hours
+### Week 5 - 23 Hours
 Tasks Completed:
-* Finished Week 5 Activities and Exercise
+* Finished Week 5 & 6 Activities and Exercise
 * Created a OneToMany ManyToOne relationship for Hibernate to relate the users table to the locations table.
 * Fixed a logging issue where my log files weren't being put into the projects logs directory.
 * Created a generic CRUD file and cleaned up the code for the DAOs.
@@ -57,3 +57,13 @@ Tasks Completed:
 * Overrode the .equals for the User and Location entities so I can compare their objects.
 
 This week was all about getting familiar with Hibernate and DAOs. Once I got the generic DAO created I learned to appreciate Hibernate a little more. The biggest blocker was understanding how to setup the OneToOne and OneToMany. Also, this week I played around with creating some tests to see if I could test automated results, which might not be the best way to handle some tests.
+
+### Week 6 - 5 Hours
+Tasks Completed:
+* Created an HTML template to integrate with the JSPs
+
+This week was all about the "view" of the independent project. Since I had to work on another project I didn't have too much time to work on anything else. The most difficult part was re-learning Bootstrap to get the dashboard of the project to look and act the way I want it to on both large and small screens.
+
+### Week 7 -  Hours
+Tasks Completed:
+* Created an HTML template to integrate with the JSPs
