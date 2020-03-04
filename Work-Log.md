@@ -95,6 +95,7 @@
 - Worked on the layout for the main template and integrating Bootstrap and FontAwesome. (4 Hours)
 - Touched up the responsiveness of the main template. (1 Hour)
 
+## Week 7
 2020-03-01
 - Ran around in circles the past 2 days trying to figure out how to link my CSS, JS, and image file to my JSPs. (8 Hours)
 
