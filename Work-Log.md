@@ -111,7 +111,7 @@
 
 2020-03-05
 - Fixed the login issue by correctly the typo in the login form. I was using j_username for the password textbox. (2 Hours)
-- Started implementing Hibernates validattion to validate the user and typing it to the registration form. Currently the validation works, and just need to work on the displaying of the error messages. They are hidden on the registration form. (4 Hours)
+- Started implementing Hibernates validation to validate the user and typing it to the registration form. Currently the validation works, and just need to work on the displaying of the error messages. They are hidden on the registration form. (4 Hours)
 
 2020-03-06
 - Finished the Hibernate validation on the registration page. Just need to deploy to AWS. (2 Hours)
