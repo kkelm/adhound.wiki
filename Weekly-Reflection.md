@@ -64,6 +64,12 @@ Tasks Completed:
 
 This week was all about the "view" of the independent project. Since I had to work on another project I didn't have too much time to work on anything else. The most difficult part was re-learning Bootstrap to get the dashboard of the project to look and act the way I want it to on both large and small screens.
 
-### Week 7 -  Hours
+### Week 7 - 37 Hours
 Tasks Completed:
-* Created an HTML template to integrate with the JSPs
+* Created a HTML template to integrate with the JSPs
+* Finished working on displaying all location for a specific user and formatting of the table for displaying the data.
+* Began implementing Hibernates validation into the user and location objects.
+* Finished integrating the Hibernate validation response into the registration form.
+* Setup the login form to use the user roles table, and setup the context.xml file to protect the dashboard directory.
+
+This week focused heavily on validation. The setup the login form was pretty straight forward with the exception of having a typo in the HTML form that threw me off for a few hours because I thought the error was more on the back-end. Another form I worked on was the registration form, and since I wanted to validate data on the back-end I had to do some tweaking of the Bootstrap's front-end validation to integrate the warnings created by Hibernates built-in validation. My take-a-way from this week is to take more advantage of the logging capabilities to narrow down errors.
