@@ -104,3 +104,20 @@
 
 2020-03-03
 - Worked on displaying all location for a specific user and formatting of the table for displaying the data. Also, reworked the web.xml so I don't need the servlet-mapping. (3 Hours)
+- Updated the AdHound database with the lastest development version, and started on Week 7 Activity and Exercise. (2 Hours)
+
+2020-03-04
+- Working on Week 7 by watching the videos and applying it to my independent projects. (4 Hours)
+
+2020-03-05
+- Fixed the login issue by correctly the typo in the login form. I was using j_username for the password textbox. (2 Hours)
+- Started implementing Hibernates validattion to validate the user and typing it to the registration form. Currently the validation works, and just need to work on the displaying of the error messages. They are hidden on the registration form. (4 Hours)
+
+2020-03-06
+- Finished the Hibernate validation on the registration page. Just need to deploy to AWS. (2 Hours)
+
+2020-03-09
+- Worked on how to display an error message if an exsisting username is found during registration. Deployed Week 7's exercise to AWS. Still need to work displaying an error message for duplicate username. (5 Hours)
+- Found a way to check duplicate usernames using the SQL constraint by casting ConstraintViolationException on the returned exception. (3 Hours)
+
+## Week 8
