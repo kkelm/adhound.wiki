@@ -73,3 +73,6 @@ Tasks Completed:
 * Setup the login form to use the user roles table, and setup the context.xml file to protect the dashboard directory.
 
 This week focused heavily on validation. The setup the login form was pretty straight forward with the exception of having a typo in the HTML form that threw me off for a few hours because I thought the error was more on the back-end. Another form I worked on was the registration form, and since I wanted to validate data on the back-end I had to do some tweaking of the Bootstrap's front-end validation to integrate the warnings created by Hibernates built-in validation. My take-a-way from this week is to take more advantage of the logging capabilities to narrow down errors.
+
+### Week 8 - 0 Hours
+Week 8 turned out to be a week to get caught up on projects not related to the class, since I have one that is due in April and another that needs to get done as soon as possible. At least I can say I've been learning something that somewhat related to the class. The two projects I'm working on have given me the opportunity to learn how to deploy a website to Azure and GCP.
