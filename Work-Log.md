@@ -121,3 +121,5 @@
 - Found a way to check duplicate usernames using the SQL constraint by casting ConstraintViolationException on the returned exception. (3 Hours)
 
 ## Week 8
+
+## Week 9
