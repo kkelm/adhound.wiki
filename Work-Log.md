@@ -121,5 +121,25 @@
 - Found a way to check duplicate usernames using the SQL constraint by casting ConstraintViolationException on the returned exception. (3 Hours)
 
 ## Week 8
-
+2020-03-19
+- Working applying Week 8's exercise to my project. Just having trouble with the business cycles JSON property coming through in the code. (6 Hours)
+2020-03-21
+- Worked on the authentication process to connect to PayPal. Fixed my JDK target version in IntelliJ, it was pointing to 1.7 causing an error with default methods. (7 Hours)
+2020-03-22
+- Created a service for PayPal with a method to get an access token. (1 Hour)
+- Working on the test for subscribing. (3 Hours)
+2020-03-23
+- Week 8 worked on integrating PayPal by creating POJOs for the returned JSON, and created method to get an access token, plan/subscription, and a subscribe method that gets a URL to redirect the user to PayPal so they can pay for the subscription. (7 Hours)
 ## Week 9
+2020-03-25
+- Had to fix my POM because I was using the wrong Maven compiler. Worked on the return URL for when the user pays for the subscription. Need to work on adding and deleting a location before I deploy to AWS. (5 Hours)
+2020-03-26
+- Discovered the locations page was pulling up 1 users locations, added additional user authentication to get the user ID so the locations are user specific. (2 Hours)
+- Created an add location form, and just need to get the front-end vadilation to show up because the CSS isn't changing. (2 Hours)
+2020-03-27
+- Fixed the problem with the error messages not displaying in the add location form. The JS at the bottom of the page needs to grab the form by an ID. (1 Hour)
+- Created services to get user specific locations and location. (4 Hours)
+2020-03-28
+- Integrated the locations GET API endpoints with the controllers, and started work on the update location form. Need to work on the API endpoint to update location information. (3 Hours)
+2020-03-29
+- Finished implementing the PUT for editing locations using the API. (3 Hours)
