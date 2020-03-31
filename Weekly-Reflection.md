@@ -74,5 +74,10 @@ Tasks Completed:
 
 This week focused heavily on validation. The setup the login form was pretty straight forward with the exception of having a typo in the HTML form that threw me off for a few hours because I thought the error was more on the back-end. Another form I worked on was the registration form, and since I wanted to validate data on the back-end I had to do some tweaking of the Bootstrap's front-end validation to integrate the warnings created by Hibernates built-in validation. My take-a-way from this week is to take more advantage of the logging capabilities to narrow down errors.
 
-### Week 8 - 0 Hours
+### Week 8 - 23 Hours
 Week 8 turned out to be a week to get caught up on projects not related to the class, since I have one that is due in April and another that needs to get done as soon as possible. At least I can say I've been learning something that somewhat related to the class. The two projects I'm working on have given me the opportunity to learn how to deploy a website to Azure and GCP.
+
+Update, since it was spring break I was able to take advantage of getting Week 8's exercise done. The biggest issue I had was passing the registration form data to PayPal. I tried to create the JSON using Java classes but PayPal would accept it for some odd reason. However, if I concatenated a string of JSON it would work.
+
+### Week 9 - 20 Hours
+Creating the API endpoints to GET data was relatively straight forward, but PUTting the database to update the database was a large challenge because two things have to happen when updating a location. First you have to get the user specific locations and then grab the location object of the location you want to update. Once that was established it was just a matter of calling the setters of the location object, and then passing the object to the DAO for CRUD processing.
