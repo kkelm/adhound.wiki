@@ -151,3 +151,27 @@
 
 2020-03-29
 - Finished implementing the PUT for editing locations using the API. (3 Hours)
+
+## Week 9-11
+
+2020-04-11
+Worked on getting caught up with the work that the others have done. Created a template for the index.jsp, updated my local database with the latest version, and added Bootstrap 4 with related files to the project. (2.5 Hours)
+
+2020-04-12
+Worked on getting all of the data from the COUNTY_COVID_DATA table, and wrote a test. What took so long was that I played around with reconstructing the JSON that was getting passed from the get all DAO method. (9 Hours)
+
+2020-04-13
+Needed to commit a last minute change to all service before I merge master into all service.
+
+Trying to display the county information on the front-end, but having trouble looping through the data. I can only select properties directly. (6 Hours)
+
+Removed AllService class and tests.
+
+Created an HTML page for the guide/documentation. (1 Hour)
+
+2020-04-14
+Added JavaDoc files.
+
+Updated the index.jsp and change the hibernate file to use the same code as the other guys.
+
+Updated the Home class and brought the code from the HTML file into the JSP.
