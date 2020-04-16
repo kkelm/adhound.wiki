@@ -81,3 +81,9 @@ Update, since it was spring break I was able to take advantage of getting Week 8
 
 ### Week 9 - 20 Hours
 Creating the API endpoints to GET data was relatively straight forward, but PUTting the database to update the database was a large challenge because two things have to happen when updating a location. First you have to get the user specific locations and then grab the location object of the location you want to update. Once that was established it was just a matter of calling the setters of the location object, and then passing the object to the DAO for CRUD processing.
+
+### Week 10-11 - 18.5+ Hours
+These 2 weeks were kind of a blur because I had some other projects to work on outside of class, but at least I was able to work on the team project a little bit.
+
+### Week 12 - 16 Hours
+Work on my CodePipeline presentation, and after about 16+ hours of looking at online tutorials and testing the AWS services I managed to put together an PowerPoint that properly walks you through the setup of using CodePipeline to deploy a simple website to an AWS EC2 instance.
