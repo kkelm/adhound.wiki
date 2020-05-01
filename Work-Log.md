@@ -175,3 +175,23 @@ Added JavaDoc files.
 Updated the index.jsp and change the hibernate file to use the same code as the other guys.
 
 Updated the Home class and brought the code from the HTML file into the JSP.
+
+## Week 12-13
+
+2020-04-18
+Got the profiles working and fixed the PayPal plan data because there were missing properties in the POJO. (Hours 2)
+
+2020-04-19
+Improved the properties profiles by getting the password info out of the src directory. Created the ability to delete a location via the API. (2 Hours)
+
+Added the delete location functionality to the website. (2 Hours)
+
+2020-04-22
+Added location contacts to the location object. Need to make a form to add contacts. (2 Hours)
+
+Pulled the location data out of the user entity, and now its in the location entity. So now you can get user specific locations using the location entity. (3 Hours)
+
+Add a list of contacts to the view location page. And fixed the location contacts in the location object. (2 Hours)
+
+2020-04-23
+Created functionality to add a location contact. (2 Hours)
