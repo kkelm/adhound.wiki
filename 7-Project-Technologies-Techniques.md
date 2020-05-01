@@ -11,7 +11,7 @@
 * Dependency Management
   * Maven
 * Web Services consumed using Java
-  * Google Maps API to show the locations on a map, and display it on the run report
+  * PayPal subscription payment processing
 * CSS
   * Bootstrap
 * Data Validation
