@@ -155,43 +155,43 @@
 ## Week 9-11
 
 2020-04-11
-Worked on getting caught up with the work that the others have done. Created a template for the index.jsp, updated my local database with the latest version, and added Bootstrap 4 with related files to the project. (2.5 Hours)
+- Worked on getting caught up with the work that the others have done. Created a template for the index.jsp, updated my local database with the latest version, and added Bootstrap 4 with related files to the project. (2.5 Hours)
 
 2020-04-12
-Worked on getting all of the data from the COUNTY_COVID_DATA table, and wrote a test. What took so long was that I played around with reconstructing the JSON that was getting passed from the get all DAO method. (9 Hours)
+- Worked on getting all of the data from the COUNTY_COVID_DATA table, and wrote a test. What took so long was that I played around with reconstructing the JSON that was getting passed from the get all DAO method. (9 Hours)
 
 2020-04-13
-Needed to commit a last minute change to all service before I merge master into all service.
+- Needed to commit a last minute change to all service before I merge master into all service.
 
-Trying to display the county information on the front-end, but having trouble looping through the data. I can only select properties directly. (6 Hours)
+- Trying to display the county information on the front-end, but having trouble looping through the data. I can only select properties directly. (6 Hours)
 
-Removed AllService class and tests.
+- Removed AllService class and tests.
 
-Created an HTML page for the guide/documentation. (1 Hour)
+- Created an HTML page for the guide/documentation. (1 Hour)
 
 2020-04-14
-Added JavaDoc files.
+- Added JavaDoc files.
 
-Updated the index.jsp and change the hibernate file to use the same code as the other guys.
+- Updated the index.jsp and change the hibernate file to use the same code as the other guys.
 
-Updated the Home class and brought the code from the HTML file into the JSP.
+- Updated the Home class and brought the code from the HTML file into the JSP.
 
 ## Week 12-13
 
 2020-04-18
-Got the profiles working and fixed the PayPal plan data because there were missing properties in the POJO. (Hours 2)
+- Got the profiles working and fixed the PayPal plan data because there were missing properties in the POJO. (Hours 2)
 
 2020-04-19
-Improved the properties profiles by getting the password info out of the src directory. Created the ability to delete a location via the API. (2 Hours)
+- Improved the properties profiles by getting the password info out of the src directory. Created the ability to delete a location via the API. (2 Hours)
 
-Added the delete location functionality to the website. (2 Hours)
+- Added the delete location functionality to the website. (2 Hours)
 
 2020-04-22
-Added location contacts to the location object. Need to make a form to add contacts. (2 Hours)
+- Added location contacts to the location object. Need to make a form to add contacts. (2 Hours)
 
-Pulled the location data out of the user entity, and now its in the location entity. So now you can get user specific locations using the location entity. (3 Hours)
+- Pulled the location data out of the user entity, and now its in the location entity. So now you can get user specific locations using the location entity. (3 Hours)
 
-Add a list of contacts to the view location page. And fixed the location contacts in the location object. (2 Hours)
+- Add a list of contacts to the view location page. And fixed the location contacts in the location object. (2 Hours)
 
 2020-04-23
-Created functionality to add a location contact. (2 Hours)
+- Created functionality to add a location contact. (2 Hours)
