@@ -176,7 +176,7 @@
 
 - Updated the Home class and brought the code from the HTML file into the JSP.
 
-## Week 12-13
+## Week 12
 
 2020-04-18
 - Got the profiles working and fixed the PayPal plan data because there were missing properties in the POJO. (Hours 2)
@@ -195,3 +195,13 @@
 
 2020-04-23
 - Created functionality to add a location contact. (2 Hours)
+
+## Week 13
+
+2020-04-26
+- Got the message listeners talking one another, and stops after the string length is greater than 100. Over thought the exercise because I thought the new message had to show up in the JSP. (13 Hours)
+
+2020-04-27
+- Playing around with ActiveMQ. (5 Hours)
+
+- Finished Week 13 Exercise. (3 Hours)
