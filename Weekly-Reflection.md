@@ -85,5 +85,8 @@ Creating the API endpoints to GET data was relatively straight forward, but PUTt
 ### Week 10-11 - 18.5+ Hours
 These 2 weeks were kind of a blur because I had some other projects to work on outside of class, but at least I was able to work on the team project a little bit.
 
-### Week 12 - 16 Hours
+### Week 12 - 25 Hours
 Work on my CodePipeline presentation, and after about 16+ hours of looking at online tutorials and testing the AWS services I managed to put together an PowerPoint that properly walks you through the setup of using CodePipeline to deploy a simple website to an AWS EC2 instance.
+
+### Week 13 - 21 Hours
+This week focused on JMS, and it proved to be a challenge to get the returned message to display on a JSP. However, after hours of research and playing around with ActiveMQ it ended up being easier than I thought. The hardest part was understanding the queue, but once I got ActiveMQ up and running to act as the queue sending and retrieving messages started to click.
