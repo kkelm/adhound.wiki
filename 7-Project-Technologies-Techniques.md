@@ -22,8 +22,7 @@
 * Hosting
   * AWS
 * Independent Research Topic/s
-  * Hibernate Validation
-  * Hibernate Search
+  * AWS CodePipeline
 * Unit Testing
   * JUnit tests to achieve 80%+ code coverage
 * IDE
